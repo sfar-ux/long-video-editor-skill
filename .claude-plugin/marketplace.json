@@ -1,8 +1,8 @@
 {
   "name": "long-video-editor",
-  "description": "Skills for making long videos, Reels and thumbnails",
+  "description": "Video editor for YouTube and Instagram",
   "owner": { "name": "sfar-ux", "url": "https://github.com/sfar-ux" },
   "plugins": [
-    { "name": "long-video-editor", "source": "./", "description": "Long narrated videos, Shorts, Reels, carousels and thumbnails from a script", "category": "media", "tags": ["video", "youtube", "instagram", "thumbnail"] }
+    { "name": "long-video-editor", "source": "./", "description": "YouTube and Instagram video editor: long videos, Shorts, Reels, posts, carousels and thumbnails", "category": "media", "tags": ["video", "youtube", "instagram", "thumbnail"] }
   ]
 }

@@ -1,8 +1,8 @@
-# Long Video Editor – a skill for Claude Code, Codex and Antigravity
+# YouTube and Instagram video editor – a skill for Claude Code, Codex and Antigravity
 
-**[हिंदी में पढ़ें](README.hi.md)**
+**[Step-by-step install guide](https://long-video-editor-skill.vercel.app)** · **[हिंदी में पढ़ें](README.hi.md)**
 
-Give your AI coding assistant a script. It works out the niche, checks the facts, records the narration, draws every picture, adds sound, and hands you finished files: a long YouTube video, Shorts, Instagram Reels, posts, carousels and thumbnails. Everything is made on your own computer with free tools. No video editor, no subscription, no stock library.
+For long YouTube videos, Shorts, Instagram Reels, posts, carousels and thumbnails. Give your AI coding assistant a script. It works out the niche, checks the facts, records the narration, draws every picture, adds sound, and hands you finished files, in one format or in all of them. Everything is made on your own computer with free tools. No video editor, no subscription, no stock library.
 
 ![Shots of the included sample video](docs/shots.jpg)
 
@@ -46,7 +46,7 @@ Start a new session and write: *I want to make a long video.*
 ### Codex
 
 ```
-npx skills add sfar-ux/long-video-editor-skill -g -a codex --skill '*' -y
+npx skills add sfar-ux/long-video-editor-skill -g -a codex --skill "*" -y
 ```
 
 This puts the three skills into `~/.agents/skills`, where Codex looks for them. You can also ask Codex itself: *"$skill-installer install the skills from github.com/sfar-ux/long-video-editor-skill, folder skills"*. Restart Codex if they do not appear, then write `$long-video-editor` or simply describe your video.
@@ -54,7 +54,7 @@ This puts the three skills into `~/.agents/skills`, where Codex looks for them. 
 ### Antigravity
 
 ```
-npx skills add sfar-ux/long-video-editor-skill -g -a antigravity --skill '*' -y
+npx skills add sfar-ux/long-video-editor-skill -g -a antigravity --skill "*" -y
 ```
 
 Antigravity reads personal skills from `~/.gemini/config/skills` and also from `~/.agents/skills`; for one project only, `.agents/skills` inside it. Open a new conversation and type `/long-video-editor`, or describe your video.

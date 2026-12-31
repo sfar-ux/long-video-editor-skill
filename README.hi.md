@@ -1,6 +1,6 @@
-# Long Video Editor – Claude Code, Codex और Antigravity के लिए skill
+# YouTube और Instagram वीडियो एडिटर – Claude Code, Codex और Antigravity के लिए skill
 
-**[Read in English](README.md)**
+**[इंस्टॉल की स्टेप-बाय-स्टेप गाइड](https://long-video-editor-skill.vercel.app)** · **[Read in English](README.md)**
 
 अपने AI असिस्टेंट को स्क्रिप्ट दीजिए। वह वीडियो का niche समझता है, फ़ैक्ट जाँचता है, आवाज़ बनाता है, हर सीन और साउंड बोले गए शब्द पर बैठाता है, और तैयार फ़ाइलें देता है: लंबी YouTube वीडियो, Shorts, Instagram Reels, पोस्ट, कैरोसेल और थंबनेल। सब कुछ आपके अपने कंप्यूटर पर, मुफ़्त टूल से।
 
@@ -41,7 +41,7 @@ claude plugin install long-video-editor@long-video-editor
 ### Codex
 
 ```
-npx skills add sfar-ux/long-video-editor-skill -g -a codex --skill '*' -y
+npx skills add sfar-ux/long-video-editor-skill -g -a codex --skill "*" -y
 ```
 
 Codex दोबारा खोलिए, फिर `$long-video-editor` लिखिए या सीधे अपनी वीडियो के बारे में बताइए।
@@ -49,7 +49,7 @@ Codex दोबारा खोलिए, फिर `$long-video-editor` लि�
 ### Antigravity
 
 ```
-npx skills add sfar-ux/long-video-editor-skill -g -a antigravity --skill '*' -y
+npx skills add sfar-ux/long-video-editor-skill -g -a antigravity --skill "*" -y
 ```
 
 नई बातचीत खोलकर `/long-video-editor` लिखिए।
