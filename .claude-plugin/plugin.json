@@ -1,0 +1,10 @@
+{
+  "name": "long-video-editor",
+  "version": "1.0.0",
+  "description": "Makes long narrated videos, Shorts, Reels, carousels and thumbnails from a script, in code, on your own computer.",
+  "author": { "name": "sfar-ux", "url": "https://github.com/sfar-ux" },
+  "homepage": "https://github.com/sfar-ux/long-video-editor-skill",
+  "repository": "https://github.com/sfar-ux/long-video-editor-skill",
+  "license": "MIT",
+  "keywords": ["video", "youtube", "instagram", "reels", "shorts", "thumbnail", "remotion", "documentary", "hindi"]
+}

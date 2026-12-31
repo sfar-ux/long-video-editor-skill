@@ -1,0 +1,13 @@
+# 01-hook
+The sky is not painted blue. So why does it look blue every single day?
+Sunlight looks white, but it is really a mix of colours: red, green, blue, and everything between.
+
+# 02-why
+When that light enters the air, it hits tiny molecules. Red light mostly passes through. Blue light bounces around in every direction.
+That is why blue reaches your eyes from the whole sky. At sunset the light travels through much more air, the blue is scattered away, and red is left.
+
+# 03-end
+So the sky is not blue. It is white light, taken apart by the air.
+
+# x-end
+The full story is on our channel.

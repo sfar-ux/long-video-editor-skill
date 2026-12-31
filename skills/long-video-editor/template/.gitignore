@@ -1,0 +1,7 @@
+node_modules/
+work/
+out/
+voice/
+public/vo/
+public/sfx/
+__pycache__/

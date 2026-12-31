@@ -1,0 +1,20 @@
+{
+  "title": "Why the sky is blue",
+  "channel": "Your Channel",
+  "niche": "science",
+  "language": "en",
+  "look": "bright",
+  "captions": true,
+  "fps": 30,
+  "voice": { "engine": "kokoro", "name": "am_michael", "speed": 1.0, "tempo": 1.05 },
+  "hear": "",
+  "music": { "default": "calm", "02-why": "curious", "x-end": "none" },
+  "outputs": {
+    "film": { "kind": "film", "size": "youtube" },
+    "reel-1": { "kind": "clip", "size": "reel", "lines": ["01-hook_1", "02-why_2", "x-end_1"] },
+    "post-1": { "kind": "clip", "size": "post", "lines": ["02-why_1", "02-why_2"] },
+    "thumb-1": { "kind": "thumb", "size": "youtube-thumb", "design": "sky" },
+    "reel-1-cover": { "kind": "thumb", "size": "reel-cover", "design": "sky" },
+    "carousel-1": { "kind": "slides", "size": "post", "slides": "sky" }
+  }
+}
