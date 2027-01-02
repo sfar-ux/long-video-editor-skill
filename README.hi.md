@@ -1,12 +1,60 @@
-# YouTube और Instagram वीडियो एडिटर – Claude Code, Codex और Antigravity के लिए skill
+# एक स्क्रिप्ट से YouTube वीडियो, Reel और थंबनेल बनाइए
 
-**[इंस्टॉल की स्टेप-बाय-स्टेप गाइड](https://long-video-editor-skill.vercel.app)** · **[Read in English](README.md)**
+Claude Code, Codex या Antigravity को अपनी स्क्रिप्ट दीजिए। Long Video Editor आपके कंप्यूटर पर वीडियो बनाता है और आवाज़ के साथ हर सीन का समय मिलाता है। अपनी रिकॉर्डिंग इस्तेमाल करें या हिंदी समेत छह भाषाओं में से कोई ऑफ़लाइन आवाज़ चुनें।
 
-अपने AI असिस्टेंट को स्क्रिप्ट दीजिए। वह वीडियो का niche समझता है, फ़ैक्ट जाँचता है, आवाज़ बनाता है, हर सीन और साउंड बोले गए शब्द पर बैठाता है, और तैयार फ़ाइलें देता है: लंबी YouTube वीडियो, Shorts, Instagram Reels, पोस्ट, कैरोसेल और थंबनेल। सब कुछ आपके अपने कंप्यूटर पर, मुफ़्त टूल से।
+[![एक ही स्क्रिप्ट से बना YouTube वीडियो और Reel](docs/preview.gif)](docs/demo.mp4)
 
-![नमूना वीडियो के सीन](docs/shots.jpg)
+**[25 सेकंड का डेमो देखें](docs/demo.mp4)** · [आवाज़ के साथ नमूने देखें](https://long-video-editor-skill.vercel.app/#s-screens) · [Read in English](README.md)
 
-![किट से बने थंबनेल](docs/thumbnails.jpg)
+## इंस्टॉल करना
+
+**1. अपना असिस्टेंट चुनें।** सिर्फ़ एक तरीका इस्तेमाल करें। टर्मिनल में चलने वाली कमांड के लिए Node.js के साथ मिलने वाला `npx` चाहिए।
+
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+Claude Code में एक बार में एक कमांड चलाएँ।
+
+```text
+/plugin marketplace add sfar-ux/long-video-editor-skill
+/plugin install long-video-editor@long-video-editor
+```
+
+</details>
+
+<details>
+<summary><strong>Codex</strong></summary>
+
+टर्मिनल में चलाएँ।
+
+```text
+npx skills add sfar-ux/long-video-editor-skill -g -a codex --skill "*" -y
+```
+
+</details>
+
+<details>
+<summary><strong>Antigravity</strong></summary>
+
+टर्मिनल में चलाएँ।
+
+```text
+npx skills add sfar-ux/long-video-editor-skill -g -a antigravity --skill "*" -y
+```
+
+</details>
+
+**2. नई बातचीत खोलकर यह लिखें।** अगर स्किल न दिखे तो असिस्टेंट दोबारा खोलें।
+
+> long-video-editor से मेरा कंप्यूटर जाँचो। कुछ डाउनलोड करने से पहले बताओ कि क्या चाहिए। sky-video नाम के नए फ़ोल्डर में “Why the sky is blue” वाला नमूना बनाओ। अंग्रेज़ी की ऑफ़लाइन आवाज़ इस्तेमाल करो। तैयार वीडियो, Reel और थंबनेल मुझे दिखाओ।
+
+**3. `sky-video/out/` खोलें।** तैयार फ़ाइलें यहाँ मिलेंगी। अपना वीडियो हिंदी में बनाने के लिए अपनी स्क्रिप्ट दें और हिंदी की आवाज़ चुनें।
+
+पहली बार करीब 1.5 GB डाउनलोड होगा। प्रोजेक्ट और वीडियो बनाने के लिए अतिरिक्त जगह रखें। Node.js 18+, Python 3.10–3.13 और FFmpeg चाहिए। 3D के लिए Blender वैकल्पिक है।
+
+[इंस्टॉल करने की गाइड](https://long-video-editor-skill.vercel.app/#install) · [सेटअप में मदद](skills/long-video-editor/references/setup.md)
+
+![हिंदी और अंग्रेज़ी के थंबनेल](docs/thumbnails.jpg)
 
 ## इसमें तीन skill हैं
 
@@ -18,41 +66,8 @@
 
 क्या बनेगा, यह आप तय करते हैं: सिर्फ़ लंबी वीडियो, सिर्फ़ Reel, सिर्फ़ थंबनेल या सब कुछ। साइज़, लंबाई, भाषा, आवाज़ और स्टाइल भी आपकी पसंद से।
 
-## इंस्टॉल करना
-
-### Claude Code
-
-Claude Code के अंदर ये दो लाइनें लिखिए:
-
-```
-/plugin marketplace add sfar-ux/long-video-editor-skill
-/plugin install long-video-editor@long-video-editor
-```
-
-या टर्मिनल में:
-
-```
-claude plugin marketplace add sfar-ux/long-video-editor-skill
-claude plugin install long-video-editor@long-video-editor
-```
-
-फिर नया सेशन खोलकर लिखिए: "मुझे लंबी वीडियो बनानी है।"
-
-### Codex
-
-```
-npx skills add sfar-ux/long-video-editor-skill -g -a codex --skill "*" -y
-```
-
-Codex दोबारा खोलिए, फिर `$long-video-editor` लिखिए या सीधे अपनी वीडियो के बारे में बताइए।
-
-### Antigravity
-
-```
-npx skills add sfar-ux/long-video-editor-skill -g -a antigravity --skill "*" -y
-```
-
-नई बातचीत खोलकर `/long-video-editor` लिखिए।
+<details>
+<summary>ख़ुद इंस्टॉल करें और नमूना बनाएँ</summary>
 
 ### तीनों एक साथ (npx के बिना)
 
@@ -67,6 +82,8 @@ python install.py all
 > हर असिस्टेंट के लिए एक ही तरीका चुनिए, वरना skill दो बार दिखेगी।
 
 ## कंप्यूटर तैयार करना
+
+नीचे दी गई Python कमांड रिपॉज़िटरी के फ़ोल्डर से चलाएँ। macOS या Linux पर ज़रूरत हो तो `python3` लिखें।
 
 असिस्टेंट यह आपके साथ करता है। ख़ुद करना हो तो:
 
@@ -102,6 +119,8 @@ python tools/make.py all
 
 पहली बार में छोटा Chrome (130 MB) और Whisper (480 MB) भी डाउनलोड होते हैं। तैयार फ़ाइलें `out/` में मिलेंगी।
 
+</details>
+
 ## आवाज़
 
 - **मुफ़्त आवाज़:** हिंदी (`hm_omega`, `hm_psi`, `hf_alpha`, `hf_beta`), अंग्रेज़ी और चार और भाषाएँ।
@@ -110,7 +129,6 @@ python tools/make.py all
 
 ## ध्यान रखें
 
-- टेस्ट Windows 11 पर हुआ है। macOS और Linux पर अभी आज़माया नहीं गया; दिक्कत आए तो GitHub पर issue खोलिए।
-- किट के सारे साउंड और म्यूज़िक कंप्यूटर पर ही बनते हैं, इसलिए कॉपीराइट की चिंता नहीं।
-- Remotion अकेले लोगों और 3 लोगों तक की कंपनी के लिए मुफ़्त है; बड़ी कंपनी को [उसका लाइसेंस](https://remotion.dev/license) चाहिए।
+- टेस्ट Windows 11 पर हुआ है। macOS और Linux पर अभी आज़माया नहीं गया। दिक्कत आए तो GitHub पर issue खोलिए।
+- इस्तेमाल से पहले [Remotion की लाइसेंस शर्तें](https://remotion.dev/license) देखें।
 - इस repo का कोड [MIT लाइसेंस](LICENSE) में है।
