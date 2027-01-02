@@ -1,7 +1,7 @@
 ---
 name: long-video-editor
 description: Makes complete narrated videos in code, from a script to finished files - long YouTube videos (documentary, explainer, case study, news, list, tutorial, review), and from the same project YouTube Shorts, Instagram Reels, posts, carousels, covers and thumbnails. Works out the niche, asks for the script, checks the facts, installs what is missing, records or takes the narration, times every picture and sound to the spoken word, renders and measures the result. Use when someone wants to make, edit or finish a long video, documentary, explainer, faceless channel video or voice-over video, says "I have a script", "make a video on this topic", "edit my long video", "लंबी वीडियो बनाओ", or wants several formats out of one video.
-license: MIT
+license: Apache-2.0
 compatibility: Needs Node.js 18+, Python 3.10-3.13 and ffmpeg. Runs on Windows, macOS and Linux. Blender is optional.
 ---
 

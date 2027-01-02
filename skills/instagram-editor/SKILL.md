@@ -1,7 +1,7 @@
 ---
 name: instagram-editor
 description: Makes finished Instagram material - Reels with voice, captions and sound, feed videos (4:5, 3:4, square), carousels, Stories and covers - from an idea, a script or an existing long video, in exactly the sizes, length, language and style the person asks for. Use for "make a reel", "edit for Instagram", "turn this video into reels", "carousel bana do", "reel cover", "इंस्टाग्राम के लिए एडिट", or any 9:16, 4:5, 3:4 or 1:1 video or picture post.
-license: MIT
+license: Apache-2.0
 compatibility: Works together with the long-video-editor skill from the same repository, which holds the drawing kit. Needs Node.js 18+, Python 3.10-3.13 and ffmpeg.
 ---
 

@@ -131,4 +131,4 @@ python tools/make.py all
 
 - टेस्ट Windows 11 पर हुआ है। macOS और Linux पर अभी आज़माया नहीं गया। दिक्कत आए तो GitHub पर issue खोलिए।
 - इस्तेमाल से पहले [Remotion की लाइसेंस शर्तें](https://remotion.dev/license) देखें।
-- इस repo का कोड [MIT लाइसेंस](LICENSE) में है।
+- इस repo का कोड [Apache License 2.0](LICENSE) में है।
