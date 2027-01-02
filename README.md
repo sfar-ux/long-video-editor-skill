@@ -165,7 +165,7 @@ out/              finished videos, subtitles (.srt) and pictures
 
 ## Licences
 
-The code is available under the [Apache License 2.0](LICENSE). Third-party tools have their own terms.
+You can use the code under either the [MIT License](LICENSE-MIT) or the [Apache License 2.0](LICENSE-APACHE), at your choice. See the [NOTICE](NOTICE) for attribution. Third-party tools have their own terms.
 
 - [Remotion](https://remotion.dev/license) renders the scenes. Check its license for your team.
 - [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) voice (Apache 2.0) through [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT), [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT), [Lucide](https://lucide.dev/license) icons (ISC), ffmpeg, and optionally Blender.

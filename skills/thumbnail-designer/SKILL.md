@@ -1,7 +1,7 @@
 ---
 name: thumbnail-designer
 description: Designs click-worthy, honest thumbnails and covers from the concept of a video - YouTube (3840x2160), Shorts (2160x3840), Instagram Reel covers, posts and any other size. Finds the tension in the topic, proposes different ideas, draws them with huge words and a solid 3D-looking object, a photo, a number, a screenshot or two sides, and tests them at the small size people really see. Use for "make a thumbnail", "thumbnail ideas", "cover for my reel", "my thumbnail gets no clicks", "थंबनेल बनाओ", or when a finished video needs its picture.
-license: Apache-2.0
+license: MIT OR Apache-2.0
 compatibility: Works together with the long-video-editor skill from the same repository, which holds the drawing kit. Needs Node.js 18+ and Python 3.10-3.13; Blender is optional.
 ---
 
